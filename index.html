@@ -17773,7 +17773,7 @@
 
     (function () {
       var DATA_BASE = 'search/';
-      var CATS = ['長編', '中編', '短編', '台本', '日記'];
+      var CATS = ['長編', '中編', '短編', '台本'];   // 日記は検索データに入れていない(build_site.py の SEARCH_DIARY)
       var MAX_WORKS = 30, MAX_HITS_OPEN = 60, SNIP = 26, FIRST_HITS = 3;
       var st = { manifest: null, works: [], ready: false, loading: null, q: '', scope: 'all', sort: 'hits',
                  all: [], shownWorks: MAX_WORKS, expanded: {}, composing: false, timer: 0 };
